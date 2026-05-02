@@ -1,0 +1,49 @@
+/* Todos los elementos de la pagina */
+* 
+{
+  font-size: 18px;
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+ /* Todos los parrafos de la pagina */
+p{
+   color: blue;
+ }
+
+/* Todos los párrafos contenidos en "primero" */
+#primero p
+{
+  color: red;
+}
+
+/* Todos los enlaces la pagina */
+a:hover
+{
+  color: black;
+}
+
+/* Los elementos "em" contenidos en "primero" */
+#primero em
+{
+  background-color: #FFFFCC;
+}
+
+em.especial
+/* Todos los elementos "em" de clase "especial" en toda la pagina */
+
+{
+  background-color: #FFCC99;
+}
+
+.normal span
+/* Elementos "span" contenidos en la clase normal */
+{
+  font-weight: bold;
+  color: red;
+  font-size: 18px;
+  font-style: italic;
+  text-decoration: underline;
+}
